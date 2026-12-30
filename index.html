@@ -522,15 +522,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 
 /* Creator deals */
 #creators{scroll-margin-top:72px;margin-bottom:48px}
-.deal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:16px}
-.deal{border:1px solid var(--line-strong);border-top:3px solid var(--copper);border-radius:8px;padding:20px;background:var(--copper-bg)}
-.deal h3{font-family:var(--font-display);font-size:1.5rem;margin-bottom:6px}
-.deal p,.deal-terms{color:var(--text-dim);font-size:.9rem;line-height:1.6}
-.deal-terms{padding-left:18px;margin-bottom:8px}
-#creators form{display:grid;gap:6px;margin-top:14px;max-width:520px}
-#creators label{font-size:.85rem;color:var(--text-dim);margin-top:6px}
-#creators input,#creators select{width:100%;padding:10px 12px;border-radius:6px;border:1px solid var(--line-strong);background:var(--ink-900);color:var(--text);font:inherit}
-#creators summary{cursor:pointer;display:inline-block}
 
 </style>
 <link rel="stylesheet" href="vellum.css">
@@ -554,7 +545,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
     <h3>Vellum App Launcher</h3>
     <p>Download the Launcher to browse, install, and run every Vellum product from one place.</p>
   </div>
-  <a class="main-btn btn-copper" href="#creators">Creator deals: from $10 a post</a>
+  <a class="main-btn btn-copper" href="#creators">Creator deals</a>
   <div class="deckle-spacer"></div>
 </header>
 <div class="deckle"></div>
@@ -575,36 +566,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 <main id="main-content" class="theme-navy">
   <section id="creators" aria-labelledby="creators-title">
     <h2 class="section-title" id="creators-title">Creator deals</h2>
-    <p class="section-sub">Make a video about a Vellum tool. YouTube, Instagram and other platforms are welcome.</p>
-    <div class="deal-grid">
-      <div class="deal"><h3>$10 per post</h3><p>For smaller channels and accounts (under 10,000 followers). One video or Instagram Reel that shows a Vellum tool in use.</p></div>
-      <div class="deal"><h3>Negotiable</h3><p>For bigger channels (10,000 followers and up). Tell us your rate and what you have in mind.</p></div>
-    </div>
-    <ul class="deal-terms">
-      <li>Say what you really think. Criticism is welcome, and payment never depends on a positive review.</li>
-      <li>You get a free copy of the tool you cover.</li>
-      <li>Mark the post as paid (for example, with Instagram&rsquo;s &ldquo;Paid partnership&rdquo; label) and mention the free copy.</li>
-      <li>We confirm the deal by email before you make anything. Payment follows once the post is live.</li>
-    </ul>
-    <details>
-      <summary class="main-btn btn-copper">Apply for a creator deal</summary>
-      <form action="https://formspree.io/f/mykvppey" method="POST">
-        <input type="hidden" name="_subject" value="Creator deal application">
-        <label for="c-platform">Main platform</label>
-        <select id="c-platform" name="platform"><option>Instagram</option><option>YouTube</option><option>TikTok</option><option>Other</option></select>
-        <label for="c-link">Profile or channel link</label>
-        <input id="c-link" name="profile_link" type="url" placeholder="https://instagram.com/yourname" required>
-        <label for="c-followers">Followers or subscribers</label>
-        <input id="c-followers" name="followers" type="number" min="0" required>
-        <label for="c-views">Typical views on your last 10 videos or Reels</label>
-        <input id="c-views" name="recent_views" type="number" min="0" required>
-        <label for="c-tool">Tool you want to cover</label>
-        <select id="c-tool" name="tool"><option>Video Editor</option><option>Vellum Video Clipper</option><option>Screen Capture</option><option>Audio Converter</option><option>Vellum App Launcher</option></select>
-        <label for="c-email">Email</label>
-        <input id="c-email" name="email" type="email" required>
-        <button type="submit" class="main-btn btn-copper">Send application</button>
-      </form>
-    </details>
+    <p class="section-sub">We offer creator deals for people who make videos or posts about Vellum tools. <a href="contact.html">Get in touch</a> to hear more.</p>
   </section>
 
   <div class="notice-banner notice-copper" role="note">
